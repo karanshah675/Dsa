@@ -1,0 +1,7 @@
+declare
+bal Account.bal%type;
+begin
+select bal into bal from Account where ac = 101;
+DBMS_OUTPUT.PUT_LINE(bal || 'not');
+end;
+/
